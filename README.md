@@ -1,5 +1,11 @@
 # tg-digest
 
+**A morning reading list from your public Telegram channels.** I built this for my own list of 86 channels. Start with a dry run, check the selected stories and use feedback on a delivered digest to tune future rankings.
+
+`Public posts → ranking → deduplication → digest → reader feedback`
+
+[How I built it (RU)](https://t.me/NikitaSevostianov/27) · [Interactive example](https://nikultimo.github.io/#projects)
+
 Personal Telegram channel digest agent. Scrapes public channels, ranks posts with an LLM,
 groups them into Russian Telegram-style sections, and self-learns from your feedback.
 
@@ -309,3 +315,7 @@ cli.py       → typer CLI wiring all above
 ## License
 
 MIT
+
+---
+
+[Nikita Sevostianov](https://nikultimo.github.io/) · [Telegram](https://t.me/NikitaSevostianov) · [Discuss a project](https://t.me/nikultimo)
